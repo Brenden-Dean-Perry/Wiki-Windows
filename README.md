@@ -1,5 +1,5 @@
 # Windows
-A wiki to document helpful Window processes. 
+A wiki page dedicated to Windows operating system, providing information, tips, and resources for users to enhance their experience with Windows.
 
 ## Windows Commands
 Windows commands are a set of instructions that can be executed in the Windows operating system to perform various tasks. These commands can be run in the Command Prompt, PowerShell, or other command-line interfaces.
