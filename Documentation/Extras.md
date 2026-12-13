@@ -8,16 +8,9 @@ The Registry Editor provides a graphical interface for navigating and editing th
 
 Often, users may need to use the Registry Editor to troubleshoot issues, customize settings, or enable/disable certain features. However, it is important to exercise caution when using the Registry Editor, as making incorrect changes can lead to system instability or malfunction.
 
-The registry can sometimes cache settings, so it is recommended to back up the registry before making any changes.
+Before editing a registry key, export that specific key so you can restore it if needed. Some applications or services may need to be restarted before changes take effect.
 
-## Icon.db
-icon.db is a database file used by Windows to store icon cache information.
+## Icon cache
+Windows caches icons to display them quickly. Cache filenames and locations vary between Windows versions, so do not assume there is a single `icon.db` file in `%LOCALAPPDATA%`.
 
-This icon cache allows Windows to quickly display icons for files, folders, and applications without having to load them from their original locations each time.
-
-If the icon cache becomes corrupted or outdated, it can lead to issues such as incorrect or missing icons. In such cases, you may need to rebuild the icon cache by deleting the icon.db file and restarting your computer.
-
-Windows will automatically recreate the icon.db file and rebuild the icon cache when you restart your computer.
-
-You can find the icon.db file in the following location:
-`C:\Users\<YourUsername>\AppData\Local\`
+If icons are missing or incorrect, follow a current rebuild procedure for your version of Windows; do not delete files based on an assumed filename or location.

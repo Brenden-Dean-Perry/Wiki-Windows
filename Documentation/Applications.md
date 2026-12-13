@@ -19,10 +19,10 @@ We can also create tasks using PowerShell commands, which provides more advanced
 Register-ScheduledTask -Xml (Get-Content "C:\path\to\task.xml" | Out-String) -TaskName "Task Name"
 ```
 
-Here is a standard Windows Task Scheduler XML template that runs a PowerShell script daily at 9:00 AM.
+This XML example defines a daily 9:00 AM trigger. Before importing it, replace the example start date, account, and script path with values for your setup. Save the XML using the encoding declared below, or update the declaration to match the file.
 ```xml
 <?xml version="1.0" encoding="UTF-16"?>
-<Task version="1.2" xmlns="http://microsoft.com">
+<Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
   <RegistrationInfo>
     <Author>DOMAIN\User</Author>
     <Description>Runs a daily PowerShell backup script.</Description>
@@ -58,14 +58,16 @@ Here is a standard Windows Task Scheduler XML template that runs a PowerShell sc
   <Actions Context="Author">
     <Exec>
       <Command>powershell.exe</Command>
-      <Arguments>-NoProfile -ExecutionPolicy Bypass -File "C:\Scripts\Backup.ps1"</Arguments>
+      <Arguments>-NoProfile -File "C:\Scripts\Backup.ps1"</Arguments>
       <WorkingDirectory>C:\Scripts</WorkingDirectory>
     </Exec>
   </Actions>
 </Task>
 ```
 
-This XML template can be saved as a .xml file and imported into Task Scheduler to create the scheduled task. You can customize the script path, trigger time, and other settings as needed.
+Save the XML as a .xml file and import it into Task Scheduler. Replace the sample account, date, and script paths first; customize other settings as needed.
+
+You can add `-ExecutionPolicy Bypass` when needed. It sets the execution policy for that PowerShell process only and may not override policy enforced by an administrator. Use it only when permitted by your organization's policy.
 
 There also exists third-party programs that can help you manage and create scheduled tasks with more advanced features and user-friendly interfaces or through code. 
 
@@ -73,12 +75,6 @@ For example, in C#, you can use the Task Scheduler Managed Wrapper library to cr
 
 
 ## MSIX and MSIX Packaging Tool
-MSIX is a modern packaging format for Windows applications that provides a more efficient and secure way to distribute and install software. 
-It is designed to replace older formats like MSI and AppX, offering benefits such as improved installation performance, better security, and easier application management.
+MSIX is a Windows app package format for distributing and installing applications. It is not a universal replacement for MSI or AppX; suitability depends on the application and deployment needs.
 
-MSIX packages can be created using tools like the MSIX Packaging Tool or Visual Studio, and they can be deployed through various methods, including Microsoft Store, Intune, or other enterprise deployment solutions. 
-Often, MSIX packages are used for distributing applications in a more streamlined and manageable way, especially in enterprise environments where application deployment and updates need to be controlled and monitored.
-
-Note: The MSIX Packaging Tool is really just a repackaging tool that allows you to convert existing application installers into the MSIX format.
-This is useful for legacy applications that may not have been originally designed for MSIX packaging, allowing them to be distributed and installed using the modern MSIX format.
-<u>It is not a tool for creating MSIX packages from scratch, but rather for converting existing installers into the MSIX format.</u>
+Visual Studio can create MSIX packages, and the MSIX Packaging Tool can convert existing desktop installers into MSIX packages. Packages can be deployed through the Microsoft Store, Intune, or other enterprise deployment solutions.

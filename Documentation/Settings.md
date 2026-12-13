@@ -3,7 +3,7 @@
 ## Power Management
 Power management in Windows refers to the features and settings that allow users to control how their computer uses power.
 
-You can access power management settings by going to the Control Panel or Settings app. Some common power management options and settings include:
+Find these settings in Settings > System > Power & battery on Windows 11, or Settings > System > Power & sleep on Windows 10. Available options vary by version and device. Common options include:
 
 - Sleep: Puts the computer into a low-power state while keeping your session in memory.
 - Hibernate: Saves the contents of your memory to the hard drive and then powers off the computer.
