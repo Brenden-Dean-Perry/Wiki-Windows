@@ -78,3 +78,7 @@ It is designed to replace older formats like MSI and AppX, offering benefits suc
 
 MSIX packages can be created using tools like the MSIX Packaging Tool or Visual Studio, and they can be deployed through various methods, including Microsoft Store, Intune, or other enterprise deployment solutions. 
 Often, MSIX packages are used for distributing applications in a more streamlined and manageable way, especially in enterprise environments where application deployment and updates need to be controlled and monitored.
+
+Note: The MSIX Packaging Tool is really just a repackaging tool that allows you to convert existing application installers into the MSIX format.
+This is useful for legacy applications that may not have been originally designed for MSIX packaging, allowing them to be distributed and installed using the modern MSIX format.
+<u>It is not a tool for creating MSIX packages from scratch, but rather for converting existing installers into the MSIX format.</u>
