@@ -5,8 +5,9 @@ A wiki page dedicated to Windows operating system, providing information, tips, 
 Below is a list of topics covered in this wiki page:
 - [Basics](#basics): Covers useful Windows shortcuts, shortcut files, and startup apps.
 - [Applications](Documentation/Applications.md): Provides information on managing and using applications in Windows, including Task Scheduler and automation.
-- [Settings](Documentation/Settings.md): Discusses various settings and configurations available in Windows, including power management, system preferences, and customization options.
+- [Environment Variables](#environment-variables): Explains the different types of environment variables in Windows, including temporary, file-stored, and persistent variables.
 - [Networking](Documentation/Networking.md): Covers accessing local network shares and applications, plus Remote Desktop.
+- [Settings](Documentation/Settings.md): Discusses various settings and configurations available in Windows, including power management, system preferences, and customization options.
 - [Extras](Documentation/Extras.md): Covers safe Registry Editor use and Windows icon-cache behavior.
 
 ## Basics
