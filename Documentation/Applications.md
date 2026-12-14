@@ -6,13 +6,23 @@ It provides a way to create and manage tasks that can perform various actions, s
 
 With Task Scheduler, you can automate repetitive tasks, improve productivity, and ensure that important actions are performed consistently without manual intervention.
 
+![Task Scheduler Create Task](../Assets/Task-Scheduler-Create-Task.png)
+
 Steps to create a task in Task Scheduler:
 - Open Task Scheduler by searching for it in the Start menu or using the Run dialog (Windows + R) and typing "taskschd.msc".
 - In the Task Scheduler window, click on "Create Basic Task" or "Create Task" to start the task creation process.
 - Follow the prompts to specify the task name, description, trigger (when the task should run), and action (what the task should do).
+    
+![Task Scheduler Create Task General](../Assets/Task-Scheduler-Create-Task-General.png)
+    
+![Task Scheduler Create Task Trigger](../Assets/Task-Scheduler-Create-Task-Trigger.png)
+
+![Task Scheduler Create Task Action](../Assets/Task-Scheduler-Create-Task-Action.png)
 - Review the settings and click "Finish" to create the task. The task will now be scheduled to run according to the specified trigger and action.
 - You can also manage existing tasks by selecting them in the Task Scheduler Library, where you can edit, disable, or delete tasks as needed.
 
+![Task Scheduler Task Post Creation](../Assets/Task-Scheduler-Post-Task-Creation.png)
+![Task Schedule Task](../Assets/Task-Scheduler-Individual-Task.png)
 We can also create tasks using PowerShell commands, which provides more advanced options and flexibility for task automation.
 ```powershell
 # Example PowerShell command to create a scheduled task
